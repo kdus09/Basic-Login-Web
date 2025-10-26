@@ -107,7 +107,7 @@ Wait a few seconds and your site will be live at
 📸 Demo
 
 Live Preview (after deploy):
-🔗 [https://your-demo-link.vercel.app](https://basic-login-web.vercel.app/)
+🔗 https://basic-login-web.vercel.app/
 
 (Replace the link above with your actual deployed URL.)
 
